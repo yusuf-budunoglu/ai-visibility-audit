@@ -59,8 +59,8 @@ The code uses the Python standard library only. Brand patterns are in `brands.js
 - ChatGPT, Perplexity and Copilot need an account and were left out of this run.
 - Rebrand and sale dates come from the banks' own announcements: [erste.pl](https://www.erste.pl), [Citi press release](https://www.citigroup.com/global/news/press-release/2026/citi-handlowy-completes-sale-consumer-banking-business-poland-velobank-sa).
 
-This is an independent study, not affiliated with any bank or with Deloitte. Raw answers are stored in `results/` for transparency.
+This is an independent study, not affiliated with any bank. Raw answers are stored in `results/` for transparency.
 
-**How I used AI:** built with Claude Code. Every number in the report is computed by `analyze.py` from the raw answers.
+**How I used AI:** developed with AI coding agents (Claude Code) under my review. Every number in the report is computed by `analyze.py` from the raw answers.
 
 MIT License, Yusuf Budunoglu.
