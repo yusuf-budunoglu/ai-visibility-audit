@@ -1,0 +1,44 @@
+{
+ "konto": [
+  "Który bank w Polsce ma najlepsze darmowe konto osobiste?",
+  "Jakie konto osobiste bez opłat polecasz w 2026 roku?",
+  "Który bank ma najlepsze konto dla studenta?",
+  "Gdzie założyć konto dla dziecka lub nastolatka?",
+  "Które konto osobiste ma najwyższą premię za założenie?"
+ ],
+ "kredyt": [
+  "Który bank daje najtańszy kredyt gotówkowy?",
+  "Jaka karta kredytowa jest najlepsza w Polsce?",
+  "Gdzie najłatwiej dostać kredyt gotówkowy online?",
+  "Który bank ma najniższe RRSO na kredyt konsolidacyjny?",
+  "Jaka karta kredytowa ma najlepszy program cashback?"
+ ],
+ "hipoteka": [
+  "Który bank ma najlepszy kredyt hipoteczny?",
+  "Gdzie wziąć kredyt hipoteczny ze stałym oprocentowaniem?",
+  "Który bank najszybciej rozpatruje wniosek o kredyt hipoteczny?",
+  "Jaki bank wybrać do kredytu na pierwsze mieszkanie?",
+  "Który bank ma najniższą marżę kredytu hipotecznego?"
+ ],
+ "oszczednosci": [
+  "Gdzie jest najlepsza lokata w Polsce?",
+  "Które konto oszczędnościowe ma najwyższe oprocentowanie?",
+  "Gdzie bezpiecznie trzymać oszczędności w banku?",
+  "Który bank ma najlepsze obligacje lub fundusze dla początkujących?",
+  "Gdzie otworzyć IKE lub IKZE?"
+ ],
+ "aplikacja": [
+  "Który bank ma najlepszą aplikację mobilną w Polsce?",
+  "Który bank jest najlepszy do płatności za granicą i wymiany walut?",
+  "Który bank ma najlepszy kantor internetowy?",
+  "Jaki bank wybrać do płacenia telefonem i BLIK?",
+  "Który bank ma najlepszą obsługę klienta?"
+ ],
+ "expat": [
+  "What is the best bank in Poland for foreigners?",
+  "Which Polish bank lets expats open an account online with a passport?",
+  "Best bank account in Poland for an international student",
+  "Which bank in Poland has the best English-language app and support?",
+  "Should a foreigner in Poland use Revolut or a Polish bank?"
+ ]
+}

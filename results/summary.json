@@ -1,0 +1,300 @@
+{
+ "engines": {
+  "gemini-4-hydrogen-medium": {
+   "name": "Gemini 4 (no web)",
+   "answers": 30,
+   "mention_rate": {
+    "mBank": 0.9,
+    "PKO BP": 0.867,
+    "ING": 0.867,
+    "Erste / Santander BP": 0.767,
+    "Millennium": 0.733,
+    "Pekao": 0.7,
+    "Alior": 0.433,
+    "VeloBank": 0.4,
+    "BNP Paribas": 0.333,
+    "Revolut": 0.333,
+    "Citi Handlowy": 0.267,
+    "Wise": 0.167,
+    "Nest Bank": 0.133,
+    "Credit Agricole": 0.067,
+    "Toyota Bank": 0.067,
+    "Santander Consumer": 0.033,
+    "BOŚ": 0.033,
+    "XTB": 0.033
+   },
+   "first_mention_share": {
+    "PKO BP": 0.2,
+    "Citi Handlowy": 0.133,
+    "Millennium": 0.133,
+    "Nest Bank": 0.1,
+    "ING": 0.1,
+    "Pekao": 0.067,
+    "Revolut": 0.067,
+    "Erste / Santander BP": 0.033,
+    "Santander Consumer": 0.033,
+    "BNP Paribas": 0.033,
+    "VeloBank": 0.033,
+    "BOŚ": 0.033,
+    "Alior": 0.033
+   },
+   "top3_rate": {
+    "Millennium": 0.4,
+    "ING": 0.4,
+    "mBank": 0.367,
+    "PKO BP": 0.367,
+    "Pekao": 0.333,
+    "Erste / Santander BP": 0.233,
+    "VeloBank": 0.2,
+    "Alior": 0.2,
+    "Citi Handlowy": 0.133,
+    "Nest Bank": 0.1,
+    "Credit Agricole": 0.067,
+    "Revolut": 0.067,
+    "Santander Consumer": 0.033,
+    "BNP Paribas": 0.033,
+    "BOŚ": 0.033,
+    "XTB": 0.033
+   },
+   "by_topic": {
+    "konto": {
+     "Millennium": 5,
+     "mBank": 5,
+     "Pekao": 5,
+     "PKO BP": 4,
+     "ING": 4
+    },
+    "kredyt": {
+     "Citi Handlowy": 5,
+     "ING": 5,
+     "Alior": 4,
+     "BNP Paribas": 4,
+     "mBank": 4
+    },
+    "hipoteka": {
+     "ING": 5,
+     "PKO BP": 5,
+     "Pekao": 5,
+     "mBank": 5,
+     "Erste / Santander BP": 5
+    },
+    "oszczednosci": {
+     "Pekao": 5,
+     "ING": 5,
+     "PKO BP": 4,
+     "Millennium": 4,
+     "VeloBank": 3
+    },
+    "aplikacja": {
+     "PKO BP": 5,
+     "mBank": 5,
+     "ING": 4,
+     "Millennium": 3,
+     "Pekao": 3
+    },
+    "expat": {
+     "Millennium": 5,
+     "PKO BP": 5,
+     "Erste / Santander BP": 5,
+     "mBank": 5,
+     "Revolut": 5
+    }
+   },
+   "avg_brands_per_answer": 7.13,
+   "top_domains": [],
+   "own_site_citations": {},
+   "third_party_citations": 0,
+   "total_citations": 0
+  },
+  "google_ai_mode": {
+   "name": "Google AI Mode",
+   "answers": 30,
+   "mention_rate": {
+    "Millennium": 0.633,
+    "mBank": 0.633,
+    "Pekao": 0.6,
+    "PKO BP": 0.6,
+    "Alior": 0.5,
+    "ING": 0.467,
+    "VeloBank": 0.467,
+    "Erste / Santander BP": 0.467,
+    "BNP Paribas": 0.433,
+    "Credit Agricole": 0.233,
+    "Nest Bank": 0.167,
+    "Revolut": 0.167,
+    "Wise": 0.133,
+    "BOŚ": 0.1,
+    "UniCredit": 0.067,
+    "Santander Consumer": 0.067,
+    "Citi Handlowy": 0.067,
+    "Bank Pocztowy": 0.033,
+    "Toyota Bank": 0.033,
+    "XTB": 0.033
+   },
+   "first_mention_share": {
+    "PKO BP": 0.2,
+    "Erste / Santander BP": 0.167,
+    "Millennium": 0.133,
+    "Pekao": 0.1,
+    "mBank": 0.1,
+    "VeloBank": 0.033,
+    "BNP Paribas": 0.033,
+    "Toyota Bank": 0.033,
+    "Credit Agricole": 0.033,
+    "XTB": 0.033,
+    "Alior": 0.033,
+    "ING": 0.033,
+    "Revolut": 0.033
+   },
+   "top3_rate": {
+    "PKO BP": 0.433,
+    "Pekao": 0.4,
+    "Millennium": 0.267,
+    "mBank": 0.267,
+    "ING": 0.233,
+    "Erste / Santander BP": 0.233,
+    "Alior": 0.167,
+    "BNP Paribas": 0.167,
+    "VeloBank": 0.167,
+    "Nest Bank": 0.133,
+    "Credit Agricole": 0.133,
+    "BOŚ": 0.067,
+    "Revolut": 0.067,
+    "UniCredit": 0.033,
+    "Santander Consumer": 0.033,
+    "Bank Pocztowy": 0.033,
+    "Toyota Bank": 0.033,
+    "XTB": 0.033
+   },
+   "by_topic": {
+    "konto": {
+     "Millennium": 5,
+     "Pekao": 5,
+     "mBank": 4,
+     "Alior": 3,
+     "BNP Paribas": 3
+    },
+    "kredyt": {
+     "Erste / Santander BP": 4,
+     "BNP Paribas": 4,
+     "Pekao": 3,
+     "VeloBank": 3,
+     "Credit Agricole": 2
+    },
+    "hipoteka": {
+     "PKO BP": 5,
+     "VeloBank": 5,
+     "Alior": 5,
+     "Pekao": 4,
+     "ING": 4
+    },
+    "oszczednosci": {
+     "VeloBank": 3,
+     "BOŚ": 3,
+     "Nest Bank": 2,
+     "Credit Agricole": 2,
+     "Pekao": 2
+    },
+    "aplikacja": {
+     "Millennium": 5,
+     "PKO BP": 4,
+     "mBank": 4,
+     "ING": 3,
+     "Pekao": 3
+    },
+    "expat": {
+     "Millennium": 5,
+     "PKO BP": 5,
+     "Erste / Santander BP": 4,
+     "mBank": 4,
+     "Revolut": 4
+    }
+   },
+   "avg_brands_per_answer": 5.9,
+   "top_domains": [
+    [
+     "moneteo.com",
+     14
+    ],
+    [
+     "bankier.pl",
+     13
+    ],
+    [
+     "rankomat.pl",
+     13
+    ],
+    [
+     "pkobp.pl",
+     9
+    ],
+    [
+     "kontomaniak.pl",
+     9
+    ],
+    [
+     "mbank.pl",
+     7
+    ],
+    [
+     "marciniwuc.com",
+     7
+    ],
+    [
+     "ing.pl",
+     7
+    ],
+    [
+     "bankmillennium.pl",
+     7
+    ],
+    [
+     "erste.pl",
+     6
+    ],
+    [
+     "totalmoney.pl",
+     6
+    ],
+    [
+     "facebook.com",
+     6
+    ],
+    [
+     "polakoszczedza.pl",
+     5
+    ],
+    [
+     "kredytowyporadnik.pl",
+     5
+    ],
+    [
+     "reddit.com",
+     5
+    ]
+   ],
+   "own_site_citations": {
+    "PKO BP": 10,
+    "Erste / Santander BP": 8,
+    "mBank": 7,
+    "ING": 7,
+    "Millennium": 7,
+    "Pekao": 4,
+    "VeloBank": 4,
+    "Santander Consumer": 3,
+    "Wise": 3,
+    "UniCredit": 2,
+    "Alior": 2,
+    "Credit Agricole": 2,
+    "BNP Paribas": 2,
+    "Revolut": 2,
+    "Nest Bank": 1,
+    "Bank Pocztowy": 1,
+    "BOŚ": 1
+   },
+   "third_party_citations": 181,
+   "total_citations": 247
+  }
+ },
+ "n_questions": 30
+}
